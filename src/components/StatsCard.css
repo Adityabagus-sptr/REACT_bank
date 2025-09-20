@@ -1,0 +1,164 @@
+.stats-card {
+  background: white;
+  border-radius: 15px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.stats-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #3498db, #2980b9);
+}
+
+.stats-card.blue::before {
+  background: linear-gradient(90deg, #3498db, #2980b9);
+}
+
+.stats-card.green::before {
+  background: linear-gradient(90deg, #27ae60, #2ecc71);
+}
+
+.stats-card.orange::before {
+  background: linear-gradient(90deg, #f39c12, #e67e22);
+}
+
+.stats-card.red::before {
+  background: linear-gradient(90deg, #e74c3c, #c0392b);
+}
+
+.stats-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.stats-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.stats-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+}
+
+.stats-card.blue .stats-icon {
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+}
+
+.stats-card.green .stats-icon {
+  background: linear-gradient(135deg, #e8f5e8, #c8e6c9);
+}
+
+.stats-card.orange .stats-icon {
+  background: linear-gradient(135deg, #fff3e0, #ffcc02);
+}
+
+.stats-card.red .stats-icon {
+  background: linear-gradient(135deg, #ffebee, #ffcdd2);
+}
+
+.stats-trend {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.trend.up {
+  color: #27ae60;
+}
+
+.trend.down {
+  color: #e74c3c;
+}
+
+.trend.neutral {
+  color: #95a5a6;
+}
+
+.change {
+  color: #7f8c8d;
+}
+
+.stats-content {
+  margin-bottom: 1rem;
+}
+
+.stats-title {
+  font-size: 0.9rem;
+  color: #7f8c8d;
+  margin: 0 0 0.5rem 0;
+  font-weight: 500;
+}
+
+.stats-value {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #2c3e50;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.stats-footer {
+  margin-top: 1rem;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 4px;
+  background: #ecf0f1;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #3498db, #2980b9);
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.stats-card.green .progress-fill {
+  background: linear-gradient(90deg, #27ae60, #2ecc71);
+}
+
+.stats-card.orange .progress-fill {
+  background: linear-gradient(90deg, #f39c12, #e67e22);
+}
+
+.stats-card.red .progress-fill {
+  background: linear-gradient(90deg, #e74c3c, #c0392b);
+}
+
+@media (max-width: 768px) {
+  .stats-card {
+    padding: 1rem;
+  }
+  
+  .stats-value {
+    font-size: 1.5rem;
+  }
+  
+  .stats-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+}

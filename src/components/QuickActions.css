@@ -1,0 +1,159 @@
+.quick-actions {
+  background: white;
+  border-radius: 15px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  margin-top: 2rem;
+}
+
+.quick-actions h3 {
+  margin: 0 0 1.5rem 0;
+  color: #2c3e50;
+  font-size: 1.2rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.quick-actions h3::before {
+  content: '⚡';
+  font-size: 1.1rem;
+}
+
+.actions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.action-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border: none;
+  border-radius: 10px;
+  background: #f8f9fa;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: left;
+  position: relative;
+  overflow: hidden;
+}
+
+.action-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #3498db, #2980b9);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.action-card:hover::before {
+  transform: scaleX(1);
+}
+
+.action-card:hover {
+  background: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.action-card.blue:hover {
+  box-shadow: 0 8px 25px rgba(52, 152, 219, 0.2);
+}
+
+.action-card.green:hover {
+  box-shadow: 0 8px 25px rgba(39, 174, 96, 0.2);
+}
+
+.action-card.purple:hover {
+  box-shadow: 0 8px 25px rgba(155, 89, 182, 0.2);
+}
+
+.action-card.orange:hover {
+  box-shadow: 0 8px 25px rgba(243, 156, 18, 0.2);
+}
+
+.action-card.red:hover {
+  box-shadow: 0 8px 25px rgba(231, 76, 60, 0.2);
+}
+
+.action-card.teal:hover {
+  box-shadow: 0 8px 25px rgba(0, 150, 136, 0.2);
+}
+
+.action-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  flex-shrink: 0;
+}
+
+.action-card.blue .action-icon {
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+}
+
+.action-card.green .action-icon {
+  background: linear-gradient(135deg, #e8f5e8, #c8e6c9);
+}
+
+.action-card.purple .action-icon {
+  background: linear-gradient(135deg, #f3e5f5, #e1bee7);
+}
+
+.action-card.orange .action-icon {
+  background: linear-gradient(135deg, #fff3e0, #ffcc02);
+}
+
+.action-card.red .action-icon {
+  background: linear-gradient(135deg, #ffebee, #ffcdd2);
+}
+
+.action-card.teal .action-icon {
+  background: linear-gradient(135deg, #e0f2f1, #b2dfdb);
+}
+
+.action-content h4 {
+  margin: 0 0 0.25rem 0;
+  color: #2c3e50;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.action-content p {
+  margin: 0;
+  color: #6c757d;
+  font-size: 0.8rem;
+  line-height: 1.3;
+}
+
+@media (max-width: 768px) {
+  .quick-actions {
+    padding: 1rem;
+  }
+  
+  .actions-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .action-card {
+    padding: 0.75rem;
+  }
+  
+  .action-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+}
